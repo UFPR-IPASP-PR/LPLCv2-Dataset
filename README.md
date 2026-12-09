@@ -158,7 +158,10 @@ The updated benchmark is comprised of 37,099 images, with 41,487 license plates 
 <img src="./images/legibility_levels.png">
 </p>
 
-The LPLCv2 dataset is available under request. If you are interested, please contact us (lmlwojcik@inf.ufpr.br or menotti@inf.ufpr.br) through an e-mail titled "2026 LPLCv2 Request Form". Please inform your name, affiliation and purpose of use. Also inform one or two of your recent publications (up to 5 years), if any. 
+The LPLCv2 dataset is available under request. If you are interested, please contact us (lmlwojcik@inf.ufpr.br or menotti@inf.ufpr.br) through an e-mail titled "2026 LPLCv2 Request Form". Please inform your name, affiliation and purpose of use. Also inform one or two of your recent publications (up to 5 years), if any.
+
+> [!IMPORTANT]
+> **For students with no publications as of yet**, please add your advisor in copy on the e-mail and link their publications instead. Or ask them to send the request.
 
 All samples in the dataset can only be used by the applicant, and only for academic research. The dataset may not be employed in commercial usage, and publications involving it must provide the proper acknowledgment. The BibTeX citation is available below.
 
